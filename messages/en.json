@@ -1,0 +1,213 @@
+{
+  "Brand": {
+    "name": "Africa Cables",
+    "email": "info@africacables.com"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "projects": "Projects",
+    "contact": "Contact",
+    "cta": "Request a Quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "switchLanguage": "Switch to Arabic",
+    "languageShort": "ع",
+    "emailUs": "Email us"
+  },
+  "Placeholder": {
+    "soon": "This page is coming soon."
+  },
+  "Hero": {
+    "eyebrow": "Africa Cables Company · ACC",
+    "titleLine1": "Born To",
+    "titleAccent": "Lead",
+    "titleLine2": "Let’s Connect Africa",
+    "subtitle": "Power, control and building cables engineered for energy, construction and infrastructure projects.",
+    "ctaPrimary": "Explore Products",
+    "ctaSecondary": "Request a Quote",
+    "alt": {
+      "power": "Diesel generator set in an industrial hall",
+      "residential": "Aerial view of a residential community",
+      "infrastructure": "Hydroelectric dam releasing water"
+    }
+  },
+  "About": {
+    "eyebrow": "About ACC",
+    "title": "Engineering in every layer, from copper to sheath.",
+    "p1": "Africa Cables manufactures power, control and building cables for utilities, contractors and industry. Every product is designed, produced and tested in-house to meet international standards.",
+    "p2": "From the first copper strand to the final outer sheath, we control each step of the process, so every metre we deliver performs exactly as specified.",
+    "points": [
+      "In-house testing laboratory",
+      "Copper and aluminium conductors",
+      "Low and medium voltage ranges"
+    ],
+    "cta": "More about us",
+    "stats": {
+      "years": {
+        "value": "25",
+        "suffix": "+",
+        "label": "Years of experience"
+      },
+      "projects": {
+        "value": "1200",
+        "suffix": "+",
+        "label": "Projects supplied"
+      },
+      "countries": {
+        "value": "18",
+        "suffix": "",
+        "label": "Countries served"
+      },
+      "products": {
+        "value": "400",
+        "suffix": "+",
+        "label": "Cable types"
+      }
+    },
+    "layers": {
+      "conductor": "Copper conductor",
+      "insulation": "XLPE insulation",
+      "screen": "Copper tape screen",
+      "sheath": "PVC outer sheath"
+    }
+  },
+  "Products": {
+    "eyebrow": "Our Products",
+    "title": "A complete range for every connection.",
+    "subtitle": "From building wires to medium-voltage power cables, engineered for reliability in demanding environments.",
+    "viewAll": "View all products",
+    "details": "View details",
+    "items": {
+      "lv": {
+        "name": "Low Voltage Power Cables",
+        "tag": "0.6/1 kV",
+        "desc": "Copper or aluminium conductors with XLPE or PVC insulation for distribution networks and industrial plants."
+      },
+      "mv": {
+        "name": "Medium Voltage Cables",
+        "tag": "Up to 33 kV",
+        "desc": "Single-core XLPE cables with semi-conductive screens and a copper tape screen for utility networks."
+      },
+      "armoured": {
+        "name": "Armoured Cables",
+        "tag": "SWA / STA",
+        "desc": "Steel wire armour for mechanical protection in direct burial, industrial and outdoor installations."
+      },
+      "control": {
+        "name": "Control & Instrumentation",
+        "tag": "Multi-core",
+        "desc": "Flexible multi-core cables for signalling, automation and control systems."
+      },
+      "building": {
+        "name": "Building Wires",
+        "tag": "450/750 V",
+        "desc": "Single-core PVC insulated wires for residential and commercial electrical installations."
+      },
+      "overhead": {
+        "name": "Overhead Conductors",
+        "tag": "AAC / ACSR",
+        "desc": "Bare stranded conductors for transmission and distribution overhead lines."
+      }
+    }
+  },
+  "Process": {
+    "eyebrow": "How It's Made",
+    "title": "Six precise steps between copper and connection.",
+    "subtitle": "Each cable passes through a controlled production line, with quality checks at every stage.",
+    "steps": {
+      "drawing": {
+        "title": "Wire Drawing",
+        "desc": "Copper rod is drawn down to precise wire diameters."
+      },
+      "stranding": {
+        "title": "Stranding",
+        "desc": "Wires are twisted into compact, flexible conductors."
+      },
+      "insulation": {
+        "title": "Insulation",
+        "desc": "XLPE or PVC is extruded evenly around each conductor."
+      },
+      "screening": {
+        "title": "Screening & Armour",
+        "desc": "Metallic screens and steel armour are applied where required."
+      },
+      "sheathing": {
+        "title": "Sheathing",
+        "desc": "A tough outer sheath seals and protects the cable."
+      },
+      "testing": {
+        "title": "Testing",
+        "desc": "Electrical and mechanical tests before every dispatch."
+      }
+    }
+  },
+  "Industries": {
+    "eyebrow": "Industries",
+    "title": "Powering the sectors that build nations.",
+    "explore": "Explore projects",
+    "items": {
+      "energy": {
+        "name": "Energy & Utilities",
+        "desc": "Cables for power plants, substations and distribution networks."
+      },
+      "construction": {
+        "name": "Construction & Real Estate",
+        "desc": "Reliable wiring for residential, commercial and mixed-use developments."
+      },
+      "industry": {
+        "name": "Industry & Power Generation",
+        "desc": "Heavy-duty solutions for factories, generators and industrial facilities."
+      }
+    }
+  },
+  "Services": {
+    "eyebrow": "Why ACC",
+    "title": "More than cables, a partner for your project.",
+    "subtitle": "Our team supports you from specification to delivery, so your project stays on time and on spec.",
+    "items": {
+      "custom": {
+        "title": "Custom Cable Design",
+        "desc": "Cables built to your exact technical requirements and project conditions."
+      },
+      "testing": {
+        "title": "Testing & Quality",
+        "desc": "Routine and type tests carried out in our in-house laboratory."
+      },
+      "support": {
+        "title": "Technical Support",
+        "desc": "Engineers who help you select the right cable for every application."
+      },
+      "delivery": {
+        "title": "On-Time Delivery",
+        "desc": "Planned production and logistics to keep your schedule on track."
+      }
+    }
+  },
+  "Cta": {
+    "title": "Have a project in mind?",
+    "subtitle": "Tell us what you need and our team will get back to you with the right cable solution.",
+    "primary": "Request a Quote",
+    "secondary": "Email us"
+  },
+  "Footer": {
+    "tagline": "Power, control and building cables engineered for energy, construction and infrastructure across Africa.",
+    "company": "Company",
+    "products": "Products",
+    "contact": "Contact",
+    "phone": "+20 2 0000 0000",
+    "address": "Industrial Zone, Cairo, Egypt",
+    "hours": "Sun – Thu, 9:00 – 17:00",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "hoursLabel": "Working hours",
+    "follow": "Follow us",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "backToTop": "Back to top"
+  }
+}

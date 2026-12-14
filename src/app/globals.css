@@ -1,26 +1,121 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ── Africa Cables brand tokens ───────────────────────── */
+@theme {
+  --color-brand: #8c1c1c;
+  --color-brand-dark: #6e1515;
+  --color-brand-soft: #f6eaea;
+  --color-ink: #111111;
+  --color-muted: #6b6b6b;
+  --color-line: #ececec;
+
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-heading), ui-serif, Georgia, serif;
+
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-brand);
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ── Hero ─────────────────────────────────────────────── */
+.hero-underline {
+  stroke-dasharray: 220;
+  stroke-dashoffset: 220;
+  animation: hero-draw 1.2s 1.1s var(--ease-smooth) forwards;
+}
+@keyframes hero-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.hero-scroll-dot {
+  animation: hero-scroll 1.8s ease-in-out infinite;
+}
+@keyframes hero-scroll {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(350%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-underline {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .hero-scroll-dot {
+    animation: none;
+  }
+}
+
+/* Cinematic background drift — very slow, barely noticeable */
+.hero-drift {
+  animation: hero-drift 38s ease-in-out infinite alternate;
+  transform-origin: 60% 50%;
+}
+@keyframes hero-drift {
+  from {
+    transform: scale(1.06) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(-1.5%, -1%, 0);
+  }
+}
+.hero-glow {
+  animation: hero-glow 9s ease-in-out infinite alternate;
+}
+@keyframes hero-glow {
+  from {
+    opacity: 0.75;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-drift,
+  .hero-glow {
+    animation: none;
+  }
+  .hero-drift {
+    transform: scale(1.06);
+  }
+}
+
+/* CTA band rings — slow, quiet rotation */
+.cta-spin {
+  animation: cta-spin 60s linear infinite;
+}
+@keyframes cta-spin {
+  to {
+    rotate: 360deg;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta-spin {
+    animation: none;
+  }
 }
